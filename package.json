@@ -22,7 +22,7 @@
 		"@1password/connect": "^1.4.3",
 		"@neato/config": "^4.1.0",
 		"@octokit/rest": "^22.0.1",
-		"@sapphire/decorators": "^6.2.0",
+		"@sapphire/decorators": "^7.0.0",
 		"@sapphire/framework": "^5.5.1",
 		"@sapphire/plugin-subcommands": "^7.0.1",
 		"@sapphire/ratelimits": "^2.4.11",
