@@ -19,7 +19,7 @@
 		"test:coverage": "DATABASE_PATH=:memory: bun test --coverage"
 	},
 	"dependencies": {
-		"@1password/connect": "^1.4.3",
+		"@1password/connect": "^1.5.0",
 		"@neato/config": "^4.1.0",
 		"@octokit/rest": "^22.0.1",
 		"@sapphire/decorators": "^6.2.0",
@@ -35,13 +35,13 @@
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.9",
+		"@biomejs/biome": "^2.6.11",
 		"bun-types": "^1.4.5",
 		"drizzle-kit": "^0.31.11",
 		"fast-check": "^4.11.0",
 		"git-cz": "^4.9.0",
 		"husky": "^9.1.7",
-		"lint-staged": "^17.6.3",
+		"lint-staged": "^17.7.0",
 		"typescript": "^7.0.2"
 	},
 	"lint-staged": {
